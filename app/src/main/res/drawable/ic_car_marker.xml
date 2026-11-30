@@ -1,0 +1,59 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="38dp"
+    android:height="38dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <path android:fillColor="#EAF5E5" android:strokeColor="#14532D" android:strokeWidth="1.5" android:pathData="M24,2 A22,22 0,1 0,24 46 A22,22 0,1 0,24 2 Z" />
+    <group android:scaleX="0.78" android:scaleY="0.78" android:pivotX="18" android:pivotY="30" android:translateX="6" android:translateY="-6">
+    <!-- Tires and mirrors sit outside the bus body for a clear top-down silhouette. -->
+    <path android:fillColor="#171C22" android:strokeColor="#06080A" android:strokeWidth="0.6"
+        android:pathData="M5.4,13.2 Q5.4,11.5 7.1,11.5 L9.1,11.5 L9.1,20.3 L7.1,20.3 Q5.4,20.3 5.4,18.6 Z
+        M26.9,11.5 L28.9,11.5 Q30.6,11.5 30.6,13.2 L30.6,18.6 Q30.6,20.3 28.9,20.3 L26.9,20.3 Z
+        M5.4,40.2 Q5.4,38.5 7.1,38.5 L9.1,38.5 L9.1,47.3 L7.1,47.3 Q5.4,47.3 5.4,45.6 Z
+        M26.9,38.5 L28.9,38.5 Q30.6,38.5 30.6,40.2 L30.6,45.6 Q30.6,47.3 28.9,47.3 L26.9,47.3 Z" />
+    <path android:fillColor="#555D65" android:pathData="M6.4,14 L8.7,14 L8.7,18 L6.4,18 Z M27.3,14 L29.6,14 L29.6,18 L27.3,18 Z M6.4,41 L8.7,41 L8.7,45 L6.4,45 Z M27.3,41 L29.6,41 L29.6,45 L27.3,45 Z" />
+
+    <!-- Side mirrors and short support arms. -->
+    <path android:fillColor="#303943" android:pathData="M8.6,8.7 L5.9,7.1 L4.4,8.8 L7.8,11.2 Z M27.4,8.7 L30.1,7.1 L31.6,8.8 L28.2,11.2 Z" />
+    <path android:fillColor="#AAB6BF" android:strokeColor="#202830" android:strokeWidth="0.7"
+        android:pathData="M3.1,6.8 Q3.1,5.5 4.4,5.5 L5.6,5.5 Q6.8,5.5 6.8,6.8 L6.8,8.4 Q6.8,9.6 5.6,9.6 L4.4,9.6 Q3.1,9.6 3.1,8.4 Z M29.2,6.8 Q29.2,5.5 30.4,5.5 L31.6,5.5 Q32.9,5.5 32.9,6.8 L32.9,8.4 Q32.9,9.6 31.6,9.6 L30.4,9.6 Q29.2,9.6 29.2,8.4 Z" />
+
+    <!-- Body shadow and yellow shell. The front of the bus points toward the top. -->
+    <path android:fillColor="#11161B" android:pathData="M12.1,2.2 L23.9,2.2 Q27.9,2.2 28.2,7 L28.2,51.7 Q28.2,56.4 24.1,57.1 L11.9,57.1 Q7.8,56.4 7.8,51.7 L7.8,7 Q8.1,2.2 12.1,2.2 Z" />
+    <path android:fillColor="#F3B824" android:strokeColor="#252B31" android:strokeWidth="1.1"
+        android:pathData="M12.2,3.1 L23.8,3.1 Q26.9,3.1 27.2,7.1 L27.2,51.3 Q27.2,55.2 23.9,55.9 L12.1,55.9 Q8.8,55.2 8.8,51.3 L8.8,7.1 Q9.1,3.1 12.2,3.1 Z" />
+
+    <!-- Front windshield, with subtle reflection. -->
+    <path android:fillColor="#172D3B" android:strokeColor="#D5A11D" android:strokeWidth="0.8"
+        android:pathData="M12.1,5.1 L23.9,5.1 Q25.4,5.1 25.8,7 L26,12.3 Q25.8,13.6 24.4,13.6 L11.6,13.6 Q10.2,13.6 10,12.3 L10.2,7 Q10.6,5.1 12.1,5.1 Z" />
+    <path android:fillColor="#6E8793" android:pathData="M11.7,6.5 L15.8,6.5 L15.8,7.4 L11.5,11.2 Z M17,6.5 L23.2,6.5 Q24.4,6.5 24.7,7.5 L20.2,11.6 L17,11.6 Z" />
+    <path android:fillColor="#202A32" android:pathData="M10.5,14.3 L25.5,14.3 L25.5,15.2 L10.5,15.2 Z" />
+
+    <!-- Side glazing and window pillars. -->
+    <path android:fillColor="#203644" android:strokeColor="#C6941B" android:strokeWidth="0.65"
+        android:pathData="M10.1,17.2 L13.8,17.2 L13.8,40.8 L10.1,40.8 Z M22.2,17.2 L25.9,17.2 L25.9,40.8 L22.2,40.8 Z" />
+    <path android:fillColor="#78909B" android:pathData="M10.7,18 L11.4,18 L11.4,39.8 L10.7,39.8 Z M22.8,18 L23.5,18 L23.5,39.8 L22.8,39.8 Z" />
+    <path android:fillColor="#D69E1B" android:pathData="M9.6,21.4 L14.3,21.4 L14.3,22.2 L9.6,22.2 Z M9.6,26.8 L14.3,26.8 L14.3,27.6 L9.6,27.6 Z M9.6,32.2 L14.3,32.2 L14.3,33 L9.6,33 Z M9.6,37.6 L14.3,37.6 L14.3,38.4 L9.6,38.4 Z
+        M21.7,21.4 L26.4,21.4 L26.4,22.2 L21.7,22.2 Z M21.7,26.8 L26.4,26.8 L26.4,27.6 L21.7,27.6 Z M21.7,32.2 L26.4,32.2 L26.4,33 L21.7,33 Z M21.7,37.6 L26.4,37.6 L26.4,38.4 L21.7,38.4 Z" />
+
+    <!-- Roof panel, center seam, and service hatches. -->
+    <path android:fillColor="#E2A91B" android:pathData="M14.8,17 L21.2,17 L21.2,41 L14.8,41 Z" />
+    <path android:fillColor="#F8D064" android:pathData="M15.4,18 L20.6,18 L20.6,22.2 L15.4,22.2 Z M15.4,36 L20.6,36 L20.6,40 L15.4,40 Z" />
+    <path android:fillColor="#BD8818" android:pathData="M17.7,17 L18.3,17 L18.3,41 L17.7,41 Z M16.1,24.1 L19.9,24.1 L19.9,25 L16.1,25 Z M16.1,33 L19.9,33 L19.9,33.9 L16.1,33.9 Z" />
+
+    <!-- Lower side safety stripe and rear emergency exit. -->
+    <path android:fillColor="#C94432" android:pathData="M9.4,43.2 L26.6,43.2 L26.6,44.4 L9.4,44.4 Z" />
+    <path android:fillColor="#F0D57D" android:pathData="M10.4,45.1 L25.6,45.1 L25.6,45.7 L10.4,45.7 Z" />
+    <path android:fillColor="#D39A1A" android:strokeColor="#815E16" android:strokeWidth="0.55"
+        android:pathData="M12,48 L24,48 L24,52.2 Q24,53.5 22.7,53.8 L13.3,53.8 Q12,53.5 12,52.2 Z" />
+    <path android:fillColor="#EBC45C" android:pathData="M14,49 L22,49 L22,49.7 L14,49.7 Z M14,51.1 L22,51.1 L22,51.7 L14,51.7 Z" />
+
+    <!-- Headlamps, tail lamps, front and rear bumpers. -->
+    <path android:fillColor="#FFF2BA" android:strokeColor="#B88412" android:strokeWidth="0.4"
+        android:pathData="M10.1,4.2 L12.7,4.2 L12.7,5.1 L10.1,5.1 Z M23.3,4.2 L25.9,4.2 L25.9,5.1 L23.3,5.1 Z" />
+    <path android:fillColor="#D84B35" android:pathData="M10.1,53.9 L12.9,53.9 L12.9,54.9 L10.1,54.9 Z M23.1,53.9 L25.9,53.9 L25.9,54.9 L23.1,54.9 Z" />
+    <path android:fillColor="#929BA1" android:strokeColor="#30383E" android:strokeWidth="0.55"
+        android:pathData="M12,1.8 L24,1.8 L24,3 L12,3 Z M12,56 L24,56 L24,57.3 L12,57.3 Z" />
+    </group>
+</vector>

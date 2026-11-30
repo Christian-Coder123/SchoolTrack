@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <application
+        android:name=".SchoolTrackApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="SchoolTrack"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SchoolTrack">
+
+        <activity android:name=".LoginActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ForgotPasswordActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ChangePasswordActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ParentHomeActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ParentMapActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ParentUpdatesActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ParentProfileActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".RouteDetailsActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".DriverDetailsActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".AbsenceActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".AbsenceDoneActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".DriverRouteActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".DriverRidersActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".DriverAlertsActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".SosConfirmActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".TripCompleteActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".DriverProfileActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".AdminOverviewActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".AdminRoutesActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".AdminPeopleActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".AdminAlertsActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".AlertDetailActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".StudentFormActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".UserFormActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".RouteFormActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".FleetActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".BusDetailsActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".BusFormActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".AnnouncementActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ReportsActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".AdminProfileActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+    </application>
+</manifest>
